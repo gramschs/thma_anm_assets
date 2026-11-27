@@ -273,8 +273,8 @@ print(gross - klein)`)}`,
              ${tex('1\\,\\text{J} = 1\\,\\text{Pa} \\cdot \\text{m}^3')}.`,
       options: [
         { text: tex('100\\,\\text{J}'),
-          why: `Bei konstantem Druck ist die Arbeit Druck mal
-                Volumenänderung:
+          why: `Bei konstantem Druck ist die Arbeit Druck mal verdrängtes
+                Volumen:
                 ${tex('2 \\cdot 10^5\\,\\text{Pa} \\cdot 0.5 \\cdot 10^{-3}\\,\\text{m}^3 = 100\\,\\text{J}')}.` },
         { text: tex('1\\,\\text{J}'),
           why: `${tex('2 \\cdot 0.5 = 1')} hat die Einheit Bar mal Liter, nicht
@@ -284,7 +284,7 @@ print(gross - klein)`)}`,
                 ist ${tex('10^{-3}\\,\\text{m}^3')}.` },
         { text: tex('4\\,\\text{J}'),
           why: `Hier wurde der Druck durch das Volumen geteilt. Die Arbeit ist
-                Druck mal Volumenänderung.` },
+                Druck mal verdrängtes Volumen.` },
       ],
       correct: 0,
     },
@@ -530,7 +530,7 @@ print(large - small)`)}`,
              ${tex('1\\,\\text{J} = 1\\,\\text{Pa} \\cdot \\text{m}^3')}.`,
       options: [
         { text: tex('100\\,\\text{J}'),
-          why: `At constant pressure, work is pressure times change in volume:
+          why: `At constant pressure, work is pressure times displaced volume:
                 ${tex('2 \\cdot 10^5\\,\\text{Pa} \\cdot 0.5 \\cdot 10^{-3}\\,\\text{m}^3 = 100\\,\\text{J}')}.` },
         { text: tex('1\\,\\text{J}'),
           why: `${tex('2 \\cdot 0.5 = 1')} has the unit bar times litre, not
@@ -540,7 +540,7 @@ print(large - small)`)}`,
                 ${tex('10^{-3}\\,\\text{m}^3')}.` },
         { text: tex('4\\,\\text{J}'),
           why: `This divides the pressure by the volume. Work is pressure times
-                change in volume.` },
+                displaced volume.` },
       ],
       correct: 0,
     },
