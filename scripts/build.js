@@ -16,6 +16,7 @@ const ENTRIES = [
   { chapter: 'chapter04', name: 'sekante-tangente' },
   { chapter: 'chapter07', name: 'chap07_sec00_quiz' },
   { chapter: 'chapter08', name: 'chap08_sec00_quiz' },
+  { chapter: 'chapter09', name: 'chap09_sec00_quiz' },
 
 ]
 
